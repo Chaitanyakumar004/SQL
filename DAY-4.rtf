@@ -1,0 +1,977 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 TimesNewRomanPSMT;\f1\froman\fcharset0 Times-Roman;\f2\fswiss\fcharset0 Helvetica;
+}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 mysql> USE PFS3;
+\f1\fs24 \
+
+\f0\fs32 Database changed
+\f1\fs24 \
+
+\f0\fs32 mysql> CREATE TABLE EMPLOYEES(
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> EMPID CHAR(5),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> FNAME VARCHAR(100),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> LNAME VARCHAR(60),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> AGE INT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> DOJ DATE,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ADDRESS TINYTEXT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> DEPT VARCHAR(50)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> );
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.30 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +---------+--------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 | Type \'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +---------+--------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 | char(5)\'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FNAME \'a0 | varchar(100) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LNAME \'a0 | varchar(60)\'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 | int\'a0 \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 | date \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS | tinytext \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 | varchar(50)\'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +---------+--------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 7 rows in set (0.04 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> -- ALTER\'a0
+\f1\fs24 \
+
+\f0\fs32 mysql> -- MODIFY THE FNAME COLUMN IN EMPLOYEES TABLE TO VARCHAR(70)
+\f1\fs24 \
+
+\f0\fs32 mysql> -- SYNTAX : ALTER TABLE TABLE-NAME MODIFY COLUMN-NAME DATATYPE SIZE.
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES MODIFY FNAME VARCHAR(70);
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.34 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +---------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +---------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FNAME \'a0 | varchar(70) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LNAME \'a0 | varchar(60) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +---------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 7 rows in set (0.01 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES MODFIFY LNAME VARCHAR(80);
+\f1\fs24 \
+
+\f0\fs32 ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'MODFIFY LNAME VARCHAR(80)' at line 1
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES MODIFY LNAME VARCHAR(80);
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (2.27 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +---------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +---------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FNAME \'a0 | varchar(70) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LNAME \'a0 | varchar(80) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +---------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 7 rows in set (0.01 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> -- ADD A NEW COLUMN NAAMED WITH LOCATION OF TYPE TINYTEXT TO THE EMPLOYEES TABLE.
+\f1\fs24 \
+
+\f0\fs32 mysql> -- SYNTAX : ALTER TABLE TABLE-NAME ADD COLUMN-NAME DATATYPE(SIZE)
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEE ADD LOCATION TINYTEXT;
+\f1\fs24 \
+
+\f0\fs32 ERROR 1146 (42S02): Table 'pfs3.employee' doesn't exist
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES ADD LOCATION TINYTEXT;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.34 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field\'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID\'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FNAME\'a0 \'a0 | varchar(70) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LNAME\'a0 \'a0 | varchar(80) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE\'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ\'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS\'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LOCATION | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 8 rows in set (0.04 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> -- TO ADD A COLUMN AFTER A PARTICULAR COLUMN
+\f1\fs24 \
+
+\f0\fs32 mysql> -- SYNTAX : ALTER TABLE TABLE-NAME ADD COLUMN-NAME AFTER SPECIFIED-COLUMN NAME
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES ADD PFID INT AFTER ADDRESS;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.14 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field\'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID\'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FNAME\'a0 \'a0 | varchar(70) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LNAME\'a0 \'a0 | varchar(80) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE\'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ\'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS\'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | PFID \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LOCATION | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 9 rows in set (0.02 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> -- RENAME THE FNAME COLUMN TO FIRSTNAME IN THE EMPLOYEES TABLE;
+\f1\fs24 \
+
+\f0\fs32 mysql> -- SYNTAX : ALTER TABLE TABLE-NAME CHANGE EXISTING-COLUMN-NAME NEW COLUMN-NAME DATATYPE(SIZE)
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES CHANGE COLUMN FNAME FIRSTNAME VARCHAR(30);
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.11 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FIRSTNAME | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LNAME \'a0 \'a0 | varchar(80) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS \'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | PFID\'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LOCATION\'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 9 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES CHANGE COLUMN LNAME LASTNAME VARCHAR(30);
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.20 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FIRSTNAME | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LASTNAME\'a0 | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS \'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | PFID\'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LOCATION\'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 9 rows in set (0.01 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> -- HOW TO DROP A COLUMN
+\f1\fs24 \
+
+\f0\fs32 mysql> -- SYNTAX : ALTER TABLE TABLE-NAME DROP COLUMN COLUMN-NAME
+\f1\fs24 \
+
+\f0\fs32 mysql> -- DROP THE COLUMN PFID IN EMPLOYEES TABLE
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES DROP COLUMN PFI;
+\f1\fs24 \
+
+\f0\fs32 ERROR 1091 (42000): Can't DROP 'PFI'; check that column/key exists
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES DROP COLUMN PFID;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.10 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FIRSTNAME | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LASTNAME\'a0 | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS \'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LOCATION\'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 8 rows in set (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES DROP COLUMN LOCATION;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.11 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 0\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FIRSTNAME | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LASTNAME\'a0 | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS \'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 7 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> -- HOW TO CHANGE TABLE -NAME
+\f1\fs24 \
+
+\f0\fs32 mysql> -- SYNTAX : ALTER TABLE TABLE-NAME RENAME TO NEW-TABLE-NAME
+\f1\fs24 \
+
+\f0\fs32 mysql> -- CHANGE THE TABLE NAME EMPLOYEES TO CODEGNAN_EMP TABLE
+\f1\fs24 \
+
+\f0\fs32 mysql> ALTER TABLE EMPLOYEES RENAME TO CODEGNAN_EMP;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.06 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 ERROR 1146 (42S02): Table 'pfs3.employees' doesn't exist
+\f1\fs24 \
+
+\f0\fs32 mysql> SHOW TABLES;
+\f1\fs24 \
+
+\f0\fs32 +----------------+
+\f1\fs24 \
+
+\f0\fs32 | Tables_in_pfs3 |
+\f1\fs24 \
+
+\f0\fs32 +----------------+
+\f1\fs24 \
+
+\f0\fs32 | codegnan_emp \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +----------------+
+\f1\fs24 \
+
+\f0\fs32 1 row in set (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC CODEGNAN_EMP;
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field \'a0 \'a0 | Type\'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID \'a0 \'a0 | char(5) \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | FIRSTNAME | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | LASTNAME\'a0 | varchar(30) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | AGE \'a0 \'a0 \'a0 | int \'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DOJ \'a0 \'a0 \'a0 | date\'a0 \'a0 \'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | ADDRESS \'a0 | tinytext\'a0 \'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPT\'a0 \'a0 \'a0 | varchar(50) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+-------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 7 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> ALTER TABLE CODEGNAN_EMP RENAME TO EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.07 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SHOW TABLES;
+\f1\fs24 \
+
+\f0\fs32 +----------------+
+\f1\fs24 \
+
+\f0\fs32 | Tables_in_pfs3 |
+\f1\fs24 \
+
+\f0\fs32 +----------------+
+\f1\fs24 \
+
+\f0\fs32 | employees\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +----------------+
+\f1\fs24 \
+
+\f0\fs32 1 row in set (0.01 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> NOTE
+\f1\fs24 \
+\
+\
+
+\f0\fs32 Part A: Create Table Assignment
+\f1\fs24 \
+
+\f0\fs32 Create a table named company_staff.
+\f1\fs24 \
+
+\f0\fs32 Add the following columns to the table:
+\f1\fs24 \
+
+\f0\fs32 \'a0emp_id, age, experience, gender, emp_name, address, salary, department, skills, joining_date.
+\f1\fs24 \
+
+\f0\fs32 Use INT datatype for emp_id.
+\f1\fs24 \
+
+\f0\fs32 Use TINYINT datatype for age.
+\f1\fs24 \
+
+\f0\fs32 Use SMALLINT datatype for experience.
+\f1\fs24 \
+
+\f0\fs32 Use CHAR(1) datatype for gender.
+\f1\fs24 \
+
+\f0\fs32 Use VARCHAR(50) datatype for emp_name.
+\f1\fs24 \
+
+\f0\fs32 Use TINYTEXT datatype for address.
+\f1\fs24 \
+
+\f0\fs32 Use DECIMAL(10,2) datatype for salary.
+\f1\fs24 \
+
+\f0\fs32 Use ENUM('HR','IT','Sales','Finance','Support') datatype for the department.
+\f1\fs24 \
+
+\f0\fs32 Use SET('Java','Python','SQL','Excel','Communication') datatype for skills.
+\f1\fs24 \
+
+\f0\fs32 Use DATE datatype for joining_date.
+\f1\fs24 \
+
+\f0\fs32 Make emp_id as PRIMARY KEY.
+\f1\fs24 \
+
+\f0\fs32 Display the structure of the table after creation.
+\f1\fs24 \
+
+\f0\fs32 Show all tables available in the database.
+\f1\fs24 \
+\
+
+\f0\fs32 CREATE TABLE company_staff (
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0emp_id INT ,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0age TINYINT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0experience SMALLINT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0gender CHAR(1),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0emp_name VARCHAR(50),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0address TINYTEXT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0salary DECIMAL(10,2),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0department ENUM('HR','IT','Sales','Finance','Support'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0skills SET('Java','Python','SQL','Excel','Communication'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0joining_date DATE
+\f1\fs24 \
+
+\f0\fs32 );
+\f1\fs24 \
+\
+
+\f0\fs32 -- 1. Add email column
+\f1\fs24 \
+
+\f0\fs32 -- 2. Add phone_number column
+\f1\fs24 \
+
+\f0\fs32 -- 3. Add bonus column after salary
+\f1\fs24 \
+
+\f0\fs32 -- 4. Add status column after department
+\f1\fs24 \
+
+\f0\fs32 -- 5. Add company_name column first -->fisrt
+\f1\fs24 \
+
+\f0\fs32 alter table table-name add column-name datatype size first;
+\f1\fs24 \
+
+\f0\fs32 -- 6. Add qualification column after emp_name
+\f1\fs24 \
+
+\f0\fs32 -- 7. Modify emp_name column
+\f1\fs24 \
+
+\f0\fs32 -- 8. Modify salary column
+\f1\fs24 \
+
+\f0\fs32 -- 9. Rename emp_name to employee_name
+\f1\fs24 \
+
+\f0\fs32 -- 10. Rename joining_date to date_of_joining
+\f1\fs24 \
+
+\f0\fs32 -- 11. Drop bonus column
+\f1\fs24 \
+
+\f0\fs32 -- 12. Drop phone_number column
+\f1\fs24 \
+
+\f0\fs32 -- 13. Rename table company_staff to staff_records
+\f1\fs24 \
+
+\f0\fs32 -- 14. Rename table staff_records back to company_staff
+\f1\fs24 \
+
+\f0\fs32 -- 15. Add last_updated column before joining_date
+\f1\fs24 \
+\
+
+\f0\fs32 -- 1. Add email column
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD email VARCHAR(100);
+\f1\fs24 \
+\
+
+\f0\fs32 -- 2. Add phone_number column
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD phone_number BIGINT;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 3. Add bonus column after salary
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD bonus DECIMAL(8,2) AFTER salary;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 4. Add status column after department
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD status VARCHAR(20) AFTER department;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 5. Add company_name column first
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD company_name VARCHAR(50) FIRST;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 6. Add qualification column after emp_name
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD qualification VARCHAR(50) AFTER emp_name;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 7. Modify emp_name column
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 MODIFY emp_name VARCHAR(100);
+\f1\fs24 \
+\
+
+\f0\fs32 -- 8. Modify salary column
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 MODIFY salary DECIMAL(12,2);
+\f1\fs24 \
+\
+
+\f0\fs32 -- 9. Rename emp_name to employee_name
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 RENAME COLUMN emp_name TO employee_name;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 10. Rename joining_date to date_of_joining
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 RENAME COLUMN joining_date TO date_of_joining;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 11. Drop bonus column
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 DROP COLUMN bonus;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 12. Drop phone_number column
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 DROP COLUMN phone_number;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 13. Rename table company_staff to staff_records
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 RENAME TO staff_records;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 14. Rename table staff_records back to company_staff
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE staff_records
+\f1\fs24 \
+
+\f0\fs32 RENAME TO company_staff;
+\f1\fs24 \
+\
+
+\f0\fs32 -- 15. Add last_updated column before joining_date
+\f1\fs24 \
+
+\f0\fs32 ALTER TABLE company_staff
+\f1\fs24 \
+
+\f0\fs32 ADD last_updated DATE after skills;
+\f1\fs24 \
+
+\f0\fs32 mysql> notee
+\f1\fs24 \
+\
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f2 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0  }

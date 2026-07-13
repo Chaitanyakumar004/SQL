@@ -1,0 +1,1667 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 TimesNewRomanPSMT;\f1\froman\fcharset0 Times-Roman;\f2\froman\fcharset0 Times-Bold;
+\f3\fnil\fcharset0 Apple-Chancery;\f4\fswiss\fcharset0 ArialMT;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid401\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid5}
+{\list\listtemplateid6\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid501\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid6}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Day-5
+\f1\fs24 \
+
+\f0\fs32 ==========
+\f1\fs24 \
+
+\f0\fs32 approach-1
+\f1\fs24 \
+
+\f0\fs32 ---------------
+\f1\fs24 \
+
+\f0\fs32 INSERT INTO TABLE-NAME(column1,column2.....column-n) values(value1,value2....valuen);
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES(EMPID,FIRSTNAME,LASTNAME,AGE,DOJ,ADDRESS,DEPT)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E001','MALLI','ARJUN',27,'2024-03-20','HYD','JAVA');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.13 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS | DEPT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD \'a0 \'a0 | JAVA |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+------+
+\f1\fs24 \
+
+\f0\fs32 1 row in set (0.02 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES(EMPID,FIRSTNAME,LASTNAME,AGE,DOJ,ADDRESS,DEPT)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E002','ARJUN','SARKAR',37,'2022-02-20','VJY','SALES'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E003','SAI','VARDAN',22,'2024-03-18','HYD','PYTHON');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 2 rows affected (0.01 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+--------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS | DEPT \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+--------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD \'a0 \'a0 | JAVA \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY \'a0 \'a0 | SALES\'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD \'a0 \'a0 | PYTHON |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+--------+
+\f1\fs24 \
+
+\f0\fs32 3 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 Approac-2
+\f1\fs24 \
+
+\f0\fs32 ------------
+\f1\fs24 \
+
+\f0\fs32 insert into table-name values(value1,value2....value-n);
+\f1\fs24 \
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E004','SUMA','SRI',24,'2025-10-10','BNG','DEVELOPMENT');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E005','MANI','SHARMA',17,'2020-09-09','MUMBAI','MARKETING'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E006','MOUNIKA','KOPPU',27,'2019-11-11','PUNE','FINANCE');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 2 rows affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI\'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE\'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 6 rows in set (0.00 sec)
+\f1\fs24 \
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E004','SUMA','SRI',24,'2025-10-10','BNG','DEVELOPMENT');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E005','MANI','SHARMA',17,'2020-09-09','MUMBAI','MARKETING'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E006','MOUNIKA','KOPPU',27,'2019-11-11','PUNE','FINANCE');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 2 rows affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI\'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE\'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 6 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> note
+\f1\fs24 \
+\
+
+\f0\fs32 Approach-3
+\f1\fs24 \
+
+\f0\fs32 ---------------
+\f1\fs24 \
+
+\f0\fs32 insert into table-name(particular columns you required) values(particular values);
+\f1\fs24 \
+\
+\
+
+\f0\fs32 INSERT INTO EMPLOYEES(FIRSTNAME,DOJ,LASTNAME,EMPID,ADDRESS)
+\f1\fs24 \
+
+\f0\fs32 VALUES
+\f1\fs24 \
+
+\f0\fs32 ('SAI','2017-07-07','RAM','E008','VIJAYAWADA');
+\f1\fs24 \
+\
+
+\f0\fs32 Approch-4
+\f1\fs24 \
+
+\f0\fs32 ------------
+\f1\fs24 \
+
+\f0\fs32 Insert into taable-name set Column-name=value,column-name=value,...... column-n=valuen;
+\f1\fs24 \
+\
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES SET EMPID='E010',FIRSTNAME='SUDHEER',LASTNAME='KUMAR',AGE=45,DOJ='2024-06-01',ADDRESS='KOLKATTA',DEPT='DEVELOPMENT';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | NULL | 2017-07-07 | VIJAYAWADA | NULL\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | NULL \'a0 \'a0 | \'a0 15 | NULL \'a0 \'a0 \'a0 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E010\'a0 | SUDHEER \'a0 | KUMAR\'a0 \'a0 | \'a0 45 | 2024-06-01 | KOLKATTA \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 10 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 UPDATE
+\f1\fs24 \
+
+\f0\fs32 =========
+\f1\fs24 \
+
+\f0\fs32 SYNTAX
+\f1\fs24 \
+
+\f0\fs32 --------
+\f1\fs24 \
+
+\f0\fs32 UPDATE TABLE-NAME SET COLUMN-NAME=VALUE WHERE CONDITION;
+\f1\fs24 \
+
+\f0\fs32 mysql> UPDATE EMPLOYEES SET LASTNAME='KUMAR' WHERE FIRSTNAME='ARUN';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Rows matched: 1\'a0 Changed: 1\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | NULL | 2017-07-07 | VIJAYAWADA | NULL\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | KUMAR\'a0 \'a0 | \'a0 15 | NULL \'a0 \'a0 \'a0 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E010\'a0 | SUDHEER \'a0 | KUMAR\'a0 \'a0 | \'a0 45 | 2024-06-01 | KOLKATTA \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 10 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> UPDATE EMPLOYEES SET AGE=47 WHERE EMPID='E008';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.02 sec)
+\f1\fs24 \
+
+\f0\fs32 Rows matched: 1\'a0 Changed: 1\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | \'a0 47 | 2017-07-07 | VIJAYAWADA | NULL\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | KUMAR\'a0 \'a0 | \'a0 15 | NULL \'a0 \'a0 \'a0 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E010\'a0 | SUDHEER \'a0 | KUMAR\'a0 \'a0 | \'a0 45 | 2024-06-01 | KOLKATTA \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 10 rows in set (0.02 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> UPDATE EMPLOYEES SET DEPT='IT' WHERE ADDRESS='VIJAYAWADA';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.01 sec)
+\f1\fs24 \
+
+\f0\fs32 Rows matched: 1\'a0 Changed: 1\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | \'a0 47 | 2017-07-07 | VIJAYAWADA | IT\'a0 \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | KUMAR\'a0 \'a0 | \'a0 15 | NULL \'a0 \'a0 \'a0 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E010\'a0 | SUDHEER \'a0 | KUMAR\'a0 \'a0 | \'a0 45 | 2024-06-01 | KOLKATTA \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 10 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> UPDATE EMPLOYEES SET DOJ='2026-06-27' WHERE EMPID='E009';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Rows matched: 1\'a0 Changed: 1\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | \'a0 47 | 2017-07-07 | VIJAYAWADA | IT\'a0 \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | KUMAR\'a0 \'a0 | \'a0 15 | 2026-06-27 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E010\'a0 | SUDHEER \'a0 | KUMAR\'a0 \'a0 | \'a0 45 | 2024-06-01 | KOLKATTA \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 10 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql>
+\f1\fs24 \
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+
+\f0\fs32 mysql> mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> \'a0 \'a0 -> ('E004','SUMA','SRI',24,'2025-10-10','BNG','DEVELOPMENT');
+\f1\fs24 \
+
+\f0\fs32 ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('E004','SUMA','SRI',24,'2025-10-10',' at line 1
+\f1\fs24 \
+
+\f0\fs32 mysql> Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0->\'a0
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> \'a0 \'a0 -> ('E005','MANI','SHARMA',17,'2020-09-09','MUMBAI','MARKETING'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> \'a0 \'a0 -> ('E006','MOUNIKA','KOPPU',27,'2019-11-11','PUNE','FINANCE');
+\f1\fs24 \
+
+\f0\fs32 ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ' at line 1
+\f1\fs24 \
+
+\f0\fs32 mysql> Query OK, 2 rows affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0->\'a0
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Query OK, 2 rows affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mys' at line 1
+\f1\fs24 \
+
+\f0\fs32 mysql> +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI\'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE\'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ^C
+\f1\fs24 \
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES SET EMPID='E010',FIRSTNAME='SUDHEER',LASTNAME='KUMAR',AGE=45,DOJ='2024-06-01',ADDRESS='KOLKATTA',DEPT='DEVELOPMENT';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | NULL | 2017-07-07 | VIJAYAWADA | NULL\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | NULL \'a0 \'a0 | \'a0 15 | NULL \'a0 \'a0 \'a0 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E010\'a0 | SUDHEER \'a0 | KUMAR\'a0 \'a0 | \'a0 45 | 2024-06-01 | KOLKATTA \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 10 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> delete from employees where empid='e010';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> select*from employees;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS\'a0 \'a0 | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD\'a0 \'a0 \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY\'a0 \'a0 \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E003\'a0 | SAI \'a0 \'a0 \'a0 | VARDAN \'a0 | \'a0 22 | 2024-03-18 | HYD\'a0 \'a0 \'a0 \'a0 | PYTHON\'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG\'a0 \'a0 \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI \'a0 \'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE \'a0 \'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | e007\'a0 | sai \'a0 \'a0 \'a0 | kiran\'a0 \'a0 | \'a0 32 | 2018-09-12 | pune \'a0 \'a0 \'a0 | admin \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E008\'a0 | SAI \'a0 \'a0 \'a0 | RAM\'a0 \'a0 \'a0 | \'a0 47 | 2017-07-07 | VIJAYAWADA | IT\'a0 \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | KUMAR\'a0 \'a0 | \'a0 15 | 2026-06-27 | DELHI\'a0 \'a0 \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+------------+-------------+
+\f1\fs24 \
+
+\f0\fs32 9 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> delete from employees where firstname='sai';
+\f1\fs24 \
+
+\f0\fs32 Query OK, 3 rows affected (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> select*from employees;
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | FIRSTNAME | LASTNAME | AGE\'a0 | DOJ\'a0 \'a0 \'a0 \'a0 | ADDRESS | DEPT\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | E001\'a0 | MALLI \'a0 \'a0 | ARJUN\'a0 \'a0 | \'a0 27 | 2024-03-20 | HYD \'a0 \'a0 | JAVA\'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E002\'a0 | ARJUN \'a0 \'a0 | SARKAR \'a0 | \'a0 37 | 2022-02-20 | VJY \'a0 \'a0 | SALES \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E004\'a0 | SUMA\'a0 \'a0 \'a0 | SRI\'a0 \'a0 \'a0 | \'a0 24 | 2025-10-10 | BNG \'a0 \'a0 | DEVELOPMENT |
+\f1\fs24 \
+
+\f0\fs32 | E005\'a0 | MANI\'a0 \'a0 \'a0 | SHARMA \'a0 | \'a0 17 | 2020-09-09 | MUMBAI\'a0 | MARKETING \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E006\'a0 | MOUNIKA \'a0 | KOPPU\'a0 \'a0 | \'a0 27 | 2019-11-11 | PUNE\'a0 \'a0 | FINANCE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | E009\'a0 | ARUN\'a0 \'a0 \'a0 | KUMAR\'a0 \'a0 | \'a0 15 | 2026-06-27 | DELHI \'a0 | TRAINEE \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-----------+----------+------+------------+---------+-------------+
+\f1\fs24 \
+
+\f0\fs32 6 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> truncate table employees;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.24 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> select*from employees;
+\f1\fs24 \
+
+\f0\fs32 Empty set (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> drop table employees;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.08 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> CREATE TABLE EMPLOYEES(
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> EMPID INT AUTO_INCREMENT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> NAME VARCHAR(100),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> DEPARTMENT VARCHAR(50)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> );
+\f1\fs24 \
+
+\f0\fs32 ERROR 1075 (42000): Incorrect table definition; there can be only one auto column and it must be defined as a key
+\f1\fs24 \
+
+\f0\fs32 mysql> EMPID INT AUTO_INCREMENT PRIMARY KEY,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> NAME VARCHAR(100),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> DEPARTMENT VARCHAR(50)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> );
+\f1\fs24 \
+
+\f0\fs32 ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'EMPID INT AUTO_INCREMENT PRIMARY KEY,
+\f1\fs24 \
+
+\f0\fs32 NAME VARCHAR(100),
+\f1\fs24 \
+
+\f0\fs32 DEPARTMENT VARCHAR(50)
+\f1\fs24 \
+
+\f0\fs32 ' at line 1
+\f1\fs24 \
+
+\f0\fs32 mysql> CREATE TABLE EMPLOYEES(
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> EMPID INT AUTO_INCREMENT PRIMARY KEY,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> NAME VARCHAR(100),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> DEPARTMENT VARCHAR(50)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> );
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.06 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO EMPLOYEES(NAME,DEPARTMENT)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('MALLI','IT'),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> ('INDU','HR');
+\f1\fs24 \
+
+\f0\fs32 Query OK, 2 rows affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-------+------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | NAME\'a0 | DEPARTMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-------+------------+
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 1 | MALLI | IT \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 2 | INDU\'a0 | HR \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-------+------------+
+\f1\fs24 \
+
+\f0\fs32 2 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> CREATE TABLE BACKUPEMPLOYEES AS\'a0
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> SELECT*FROM EMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 2 rows affected (0.06 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> DESC BACKUPEMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +------------+--------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | Field\'a0 \'a0 \'a0 | Type \'a0 \'a0 \'a0 \'a0 | Null | Key | Default | Extra |
+\f1\fs24 \
+
+\f0\fs32 +------------+--------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID\'a0 \'a0 \'a0 | int\'a0 \'a0 \'a0 \'a0 \'a0 | NO \'a0 | \'a0 \'a0 | 0 \'a0 \'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | NAME \'a0 \'a0 \'a0 | varchar(100) | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | DEPARTMENT | varchar(50)\'a0 | YES\'a0 | \'a0 \'a0 | NULL\'a0 \'a0 | \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +------------+--------------+------+-----+---------+-------+
+\f1\fs24 \
+
+\f0\fs32 3 rows in set (0.03 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM BACKUPEMPLOYEES;
+\f1\fs24 \
+
+\f0\fs32 +-------+-------+------------+
+\f1\fs24 \
+
+\f0\fs32 | EMPID | NAME\'a0 | DEPARTMENT |
+\f1\fs24 \
+
+\f0\fs32 +-------+-------+------------+
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 1 | MALLI | IT \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 2 | INDU\'a0 | HR \'a0 \'a0 \'a0 \'a0 |
+\f1\fs24 \
+
+\f0\fs32 +-------+-------+------------+
+\f1\fs24 \
+
+\f0\fs32 2 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> CREATE TABLE PRODUCTS(
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> PRODUCTID INT PRIMARY KEY,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> PRICE DECIMAL(10,2),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> QUANTITY INT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> TOTALAMOUNT DECIMAL(10,2) GENERATED ALWAYS AS(PRICE*QUANTITY) STORED
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> );
+\f1\fs24 \
+
+\f0\fs32 Query OK, 0 rows affected (0.08 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> INSERT INTO PRODUCTS(PRODUCTID,PRICE,QUANTITY)
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> VALUES
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> (1,50,3),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0-> (2,100.25,6);
+\f1\fs24 \
+
+\f0\fs32 Query OK, 2 rows affected (0.03 sec)
+\f1\fs24 \
+
+\f0\fs32 Records: 2\'a0 Duplicates: 0\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM PRODUCTS;
+\f1\fs24 \
+
+\f0\fs32 +-----------+--------+----------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | PRODUCTID | PRICE\'a0 | QUANTITY | TOTALAMOUNT |
+\f1\fs24 \
+
+\f0\fs32 +-----------+--------+----------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 \'a0 \'a0 1 |\'a0 50.00 |\'a0 \'a0 \'a0 \'a0 3 |\'a0 \'a0 \'a0 150.00 |
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 \'a0 \'a0 2 | 100.25 |\'a0 \'a0 \'a0 \'a0 6 |\'a0 \'a0 \'a0 601.50 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+--------+----------+-------------+
+\f1\fs24 \
+
+\f0\fs32 2 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> UPDATE PRODUCTS SET PRICE=500 WHERE PRODUCTID=1;
+\f1\fs24 \
+
+\f0\fs32 Query OK, 1 row affected (0.02 sec)
+\f1\fs24 \
+
+\f0\fs32 Rows matched: 1\'a0 Changed: 1\'a0 Warnings: 0
+\f1\fs24 \
+\
+
+\f0\fs32 mysql> SELECT*FROM PRODUCTS;
+\f1\fs24 \
+
+\f0\fs32 +-----------+--------+----------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | PRODUCTID | PRICE\'a0 | QUANTITY | TOTALAMOUNT |
+\f1\fs24 \
+
+\f0\fs32 +-----------+--------+----------+-------------+
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 \'a0 \'a0 1 | 500.00 |\'a0 \'a0 \'a0 \'a0 3 | \'a0 \'a0 1500.00 |
+\f1\fs24 \
+
+\f0\fs32 | \'a0 \'a0 \'a0 \'a0 2 | 100.25 |\'a0 \'a0 \'a0 \'a0 6 |\'a0 \'a0 \'a0 601.50 |
+\f1\fs24 \
+
+\f0\fs32 +-----------+--------+----------+-------------+
+\f1\fs24 \
+
+\f0\fs32 2 rows in set (0.00 sec)
+\f1\fs24 \
+\
+
+\f0\fs32 Drop,delete,truncate
+\f1\fs24 \
+\
+\
+
+\f0\fs32 Delete
+\f1\fs24 \
+
+\f0\fs32 ========
+\f1\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs32 \cf0 Step-by-Step Example in MySQL:
+\f2\b\fs28 \
+
+\f0\b0\fs32 Step 1: Create the Table and Insert Data
+\f2\b\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 First, create the employees table and insert sample data.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- Drop table if it already exists
+\f1\fs24 \
+
+\f0\fs32 DROP TABLE IF EXISTS employees;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Create employees table with AUTO_INCREMENT primary key
+\f1\fs24 \
+
+\f0\fs32 CREATE TABLE employees (
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0employee_id INT PRIMARY KEY AUTO_INCREMENT,
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0first_name VARCHAR(50),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0last_name VARCHAR(50),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0department VARCHAR(50),
+\f1\fs24 \
+
+\f0\fs32 \'a0\'a0\'a0\'a0salary DECIMAL(10, 2)
+\f1\fs24 \
+
+\f0\fs32 );
+\f1\fs24 \
+\
+
+\f0\fs32 INSERT INTO employees (first_name, last_name, department, salary)
+\f1\fs24 \
+
+\f0\fs32 VALUES
+\f1\fs24 \
+
+\f0\fs32 ('Ravi', 'Kumar', 'HR', 50000.00),
+\f1\fs24 \
+
+\f0\fs32 ('Anjali', 'Sharma', 'Sales', 60000.00),
+\f1\fs24 \
+
+\f0\fs32 ('Amit', 'Patel', 'HR', 55000.00),
+\f1\fs24 \
+
+\f0\fs32 ('Sneha', 'Reddy', 'Engineering', 70000.00),
+\f1\fs24 \
+
+\f0\fs32 ('Vikram', 'Nair', 'Sales', 65000.00);
+\f1\fs24 \
+\
+\
+\
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs32 \cf0 Step 2: Use DELETE with Rollback
+\f2\b\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 The DELETE command can be used with a transaction, and changes can be rolled back if needed.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- Start a transaction
+\f1\fs24 \
+
+\f0\fs32 START TRANSACTION;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Perform DELETE operation (delete employees from the Sales department)
+\f1\fs24 \
+
+\f0\fs32 DELETE FROM employees WHERE department = 'Sales';
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check the current state of the table (after DELETE but before commit or rollback)
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Rollback the transaction (undo the DELETE)
+\f1\fs24 \
+
+\f0\fs32 ROLLBACK;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check the data again (after rollback)
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees;
+\f1\fs24 \
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls1\ilvl0
+\f0\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Expected Outcome: After ROLLBACK, no rows should be deleted from the table, and the Sales department employees will be restored.
+\f3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0 \cf0 If you had used COMMIT instead of ROLLBACK, the changes would be permanent.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- COMMIT the changes if you want the DELETE to be permanent
+\f1\fs24 \
+
+\f0\fs32 COMMIT;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check the data after commit
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees;
+\f1\fs24 \
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls2\ilvl0
+\f0\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Expected Outcome: The employees from the Sales department would be deleted permanently.
+\f3 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs24 \cf0 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs32 \cf0 Step 3: Use TRUNCATE (Not Rollbackable in MySQL)
+\f2\b\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 In MySQL, TRUNCATE is a DDL (Data Definition Language) operation, not a DML (Data Manipulation Language) operation. This means it cannot be rolled back in MySQL.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- Start a new transaction
+\f1\fs24 \
+
+\f0\fs32 START TRANSACTION;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Perform TRUNCATE operation (remove all rows from the table)
+\f1\fs24 \
+
+\f0\fs32 TRUNCATE TABLE employees;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check the data after TRUNCATE (before commit or rollback)
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Rollback will not work here, because TRUNCATE cannot be rolled back in MySQL.
+\f1\fs24 \
+
+\f0\fs32 -- Try ROLLBACK (it won't undo TRUNCATE in MySQL)
+\f1\fs24 \
+
+\f0\fs32 ROLLBACK;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check the data again (it won't restore the data)
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees;
+\f1\fs24 \
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls3\ilvl0
+\f0\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Expected Outcome: After TRUNCATE, the table will be empty, and ROLLBACK will have no effect because TRUNCATE in MySQL cannot be rolled back.
+\f4 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0 \cf0 If you had used COMMIT, the data would be permanently deleted.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- COMMIT the changes if you want the TRUNCATE to be permanent
+\f1\fs24 \
+
+\f0\fs32 COMMIT;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check the data after commit
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees;
+\f1\fs24 \
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls4\ilvl0
+\f0\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Expected Outcome: The table will remain empty after a successful commit of the TRUNCATE.
+\f4 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0 \cf0 Step 4: Use DROP (Not Rollbackable in MySQL)
+\f2\b\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 In MySQL, DROP is also a DDL command and cannot be rolled back once executed. It will completely remove the table from the database.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- Start a new transaction
+\f1\fs24 \
+
+\f0\fs32 START TRANSACTION;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Perform DROP operation (remove the employees table)
+\f1\fs24 \
+
+\f0\fs32 DROP TABLE employees;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Check if the table still exists (before commit or rollback)
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees; -- This will give an error because the table no longer exists
+\f1\fs24 \
+\
+
+\f0\fs32 -- Rollback will not work here, because DROP cannot be rolled back in MySQL.
+\f1\fs24 \
+
+\f0\fs32 ROLLBACK;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Try checking the data again (it won't restore the table)
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees; -- This will give an error again
+\f1\fs24 \
+\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls5\ilvl0
+\f0\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Expected Outcome: After DROP, the table is removed from the database, and ROLLBACK will not restore the table, because DROP is not rollbackable in MySQL.
+\f4 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0 \cf0 If you had used COMMIT, the table would be permanently removed.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 -- COMMIT the changes if you want the DROP to be permanent
+\f1\fs24 \
+
+\f0\fs32 COMMIT;
+\f1\fs24 \
+\
+
+\f0\fs32 -- Attempting to check the table will result in an error, as it no longer exists.
+\f1\fs24 \
+
+\f0\fs32 SELECT * FROM employees; -- Error: Table doesn't exist
+\f1\fs24 \
+\
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs32 \cf0 Summary:
+\f2\b\fs28 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls6\ilvl0
+\f0\b0\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 DELETE: Can be rolled back within a transaction.\
+\ls6\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 TRUNCATE: Cannot be rolled back in MySQL (it\'92s treated as a DDL command).\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls6\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 DROP: Cannot be rolled back in MySQL (it\'92s a DDL command that completely removes the table).\
+\pard\pardeftab720\sa320\partightenfactor0
+\cf0 To safely perform actions that can be rolled back in MySQL, you should rely on DELETE within transactions. TRUNCATE and DROP are permanent changes in MySQL and cannot be undone unless you have backups or restore points.
+\f1\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs32 \cf0 Key Differences Summary:
+\f2\b\fs28 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs24 \cf0 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs32 \cf0 Feature
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs32 \cf0 DROP
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs32 \cf0 DELETE
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\qc\partightenfactor0
+
+\f0\fs32 \cf0 TRUNCATE
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Action
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Removes the table or object
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Removes specific rows from a table
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Removes all rows, keeps structure
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Data Removed
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Table structure + data
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Specific rows (based on WHERE)
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 All rows
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Table Structure
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Removed
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Intact
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Intact
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Performance
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Slow (due to full removal)
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Slower (row-by-row)
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Fast (bulk deletion)
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Rollback
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 No (unless in transaction)
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Yes
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Yes (if in transaction, varies by DB)
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf0 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth2493\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2160
+\clvertalt \clshdrawnil \clwWidth2653\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth3113\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx6480
+\clvertalt \clshdrawnil \clwWidth3353\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Auto-Increment Reset
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 N/A
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 No
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Yes (depending on DB)
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+}

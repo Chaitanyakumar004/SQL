@@ -1,0 +1,2875 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 TimesNewRomanPSMT;\f1\froman\fcharset0 Times-Roman;\f2\froman\fcharset0 TimesNewRomanPS-BoldMT;
+\f3\froman\fcharset0 Times-Bold;\f4\froman\fcharset0 TimesNewRomanPS-BoldItalicMT;\f5\froman\fcharset0 TimesNewRomanPS-ItalicMT;
+}
+{\colortbl;\red255\green255\blue255;\red251\green0\blue7;\red0\green0\blue0;\red109\green109\blue109;
+\red22\green165\blue63;}
+{\*\expandedcolortbl;;\cssrgb\c100000\c0\c0;\cssrgb\c0\c0\c0;\cssrgb\c50196\c50196\c50196;
+\cssrgb\c0\c69020\c31373;}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid1\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf2 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Clauses in MYSQL
+\f1\fs24 \cf0 \strokec3 \
+
+\f0\fs32 \cf2 \strokec2 -------------------------------
+\f1\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 In MySQL, 
+\f2\b clauses
+\f0\b0  are used to control 
+\f2\b how data is selected, filtered, grouped, sorted, or modified
+\f0\b0  in SQL queries.\uc0\u8232  They make SQL statements more meaningful and powerful.
+\f1\fs24 \
+
+\f0\fs32 Think of clauses like 
+\f2\b instructions
+\f0\b0  given to the database.
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 where clause
+\f1\b0\fs24 \
+
+\f2\b\fs32 ================
+\f1\b0\fs24 \
+
+\f2\b\fs32 filter records based on specified conditions where clauses can be used as comparison operators, logical operators and ..etc operators.
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 syntax
+\f1\b0\fs24 \
+
+\f2\b\fs32 ---------
+\f1\b0\fs24 \
+
+\f2\b\fs32 select column1,column2....
+\f1\b0\fs24 \
+
+\f2\b\fs32 from table
+\f1\b0\fs24 \
+
+\f2\b\fs32 where condition.
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Group by clause
+\f1\b0\fs24 \
+
+\f2\b\fs32 ===================
+\f1\b0\fs24 \
+
+\f2\b\fs32 The group by clause is used to group rows having the same values in one or more columns. It is commonly used with aggregate functions such as sum(),min(),max(),avg(),count().
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 syntax
+\f1\b0\fs24 \
+
+\f2\b\fs32 ---------
+\f1\b0\fs24 \
+
+\f2\b\fs32 select column-name,aggregate_function(column-name)
+\f1\b0\fs24 \
+
+\f2\b\fs32 from table-name
+\f1\b0\fs24 \
+
+\f2\b\fs32 group by column_name.
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Having Clause
+\f1\b0\fs24 \
+
+\f2\b\fs32 ---------------
+\f1\b0\fs24 \
+
+\f2\b\fs32 The having clause is used to filter grouped records after group by clause. it is similar to where but it works on grouped instead of individual rows.
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 syntax
+\f1\b0\fs24 \
+
+\f2\b\fs32 -----------
+\f1\b0\fs24 \
+
+\f2\b\fs32 select column-name,
+\f1\b0\fs24 \
+
+\f2\b\fs32 aggregate_function(column-name)
+\f1\b0\fs24 \
+
+\f2\b\fs32 from table-name
+\f1\b0\fs24 \
+
+\f2\b\fs32 group by column-name
+\f1\b0\fs24 \
+
+\f2\b\fs32 having condition.
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Order By Clause
+\f1\b0\fs24 \
+
+\f2\b\fs32 ------------------
+\f1\b0\fs24 \
+
+\f2\b\fs32 the order by clause is used to sort the result set in ascending(ASC)or descending(Desc)order.
+\f1\b0\fs24 \
+
+\f2\b\fs32 asc-->Ascending order by default.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Desc-->Descending order
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 syntax:
+\f1\b0\fs24 \
+
+\f2\b\fs32 ----------
+\f1\b0\fs24 \
+
+\f2\b\fs32 select column-name
+\f1\b0\fs24 \
+
+\f2\b\fs32 from table-name
+\f1\b0\fs24 \
+
+\f2\b\fs32 order by column-name asc;
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 \'a0
+\f1\b0\fs24 \cf0 \strokec3 \
+
+\f2\b\fs32 \cf2 \strokec2 Example
+\f1\b0\fs24 \cf0 \strokec3 \
+
+\f2\b\fs32 \cf2 \strokec2 \'97--
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Step 1: Create Table
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+
+\f2\b\fs32 \cf0 CREATE TABLE STUDENTS (
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0StudentID INT AUTO_INCREMENT PRIMARY KEY,
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0Name VARCHAR(50),
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0Age INT,
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0Department VARCHAR(30),
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0Marks INT,
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0City VARCHAR(30)
+\f1\b0\fs24 \
+
+\f2\b\fs32 );
+\f1\b0\fs24 \
+\
+
+\f2\b\fs32 \'a0Insert Sample Data (without StudentID)
+\f1\b0\fs24 \
+
+\f2\b\fs32 INSERT INTO STUDENTS (Name, Age, Department, Marks, City) VALUES
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Anil', 20, 'CSE', 85, 'Hyderabad'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Sneha', 22, 'ECE', 75, 'Mumbai'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Ravi', 20, 'CSE', NULL, 'Hyderabad'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Divya', 23, 'MECH', 65, NULL),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Kiran', 22, 'ECE', 75, 'Pune'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Varun', 21, 'CSE', 92, 'Chennai'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Priya', 20, 'EEE', 88, 'Delhi'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('John', 22, 'MECH', 55, 'Mumbai'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Rekha', 21, 'ECE', 75, 'Pune'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Ramesh', 23, 'EEE', NULL, 'Delhi');
+\f1\b0\fs24 \
+\
+
+\f2\b\fs32 select*from students;
+\f1\b0\fs24 \
+\
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs42\fsmilli21333 \cf2 \strokec2 WHERE Clause Exercises\'a0
+\f3\fs48 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 Question 1
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students who belong to the CSE department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Department = 'CSE';
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students whose marks are greater than 80.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Marks > 80;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students who are 22 years old.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Age = 22;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students who belong to Mumbai.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE City = 'Mumbai';
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students whose marks are less than 70.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Marks < 70;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 6
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students whose marks are between 70 and 90.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Marks BETWEEN 70 AND 90;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 7
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students whose age is not equal to 20.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Age <> 20;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 8
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students who belong to CSE and have marks greater than 80.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Department = 'CSE'\u8232  AND Marks > 80;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 9
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students who belong to ECE or EEE department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE Department = 'ECE'\u8232  OR Department = 'EEE';
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 10
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students whose city is not Delhi.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  WHERE City <> 'Delhi';
+\f1\b0\fs24 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs48 \cf2 \strokec2 GROUP BY Clause
+\fs61\fsmilli30667 \cf0 \strokec3 \'a0
+\f3\fs48 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\fs32 \cf0 Question 1
+\f3\fs48 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the total number of students in each department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, COUNT(*) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the average marks of students in each department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, AVG(Marks) AS Average_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the highest marks scored in each department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, MAX(Marks) AS Highest_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the lowest marks scored in each department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, MIN(Marks) AS Lowest_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the total marks obtained by students in each department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, SUM(Marks) AS Total_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 6
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the number of students in each city.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City, COUNT(*) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY City;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 7
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the average age of students in each department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, AVG(Age) AS Average_Age\uc0\u8232  FROM students\u8232  GROUP BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 8
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the total marks obtained by students in each city.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City, SUM(Marks) AS Total_Marks\uc0\u8232  FROM students\u8232  GROUP BY City;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 9
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the highest marks in each city.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City, MAX(Marks) AS Highest_Marks\uc0\u8232  FROM students\u8232  GROUP BY City;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 10
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the total number of students according to age.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Age, COUNT(*) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY Age;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs48 \cf2 \strokec2 HAVING Clause\'a0
+\f3 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 Question 1
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display departments having more than 2 students.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, COUNT(
+\f4\i ) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY Department\u8232  HAVING COUNT(
+\f2\i0 ) > 2;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display departments whose average marks are greater than 75.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, AVG(Marks) AS Average_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department\u8232  HAVING AVG(Marks) > 75;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display cities having more than one student.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City, COUNT(
+\f4\i ) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY City\u8232  HAVING COUNT(
+\f2\i0 ) > 1;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display departments whose total marks are greater than 150.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, SUM(Marks) AS Total_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department\u8232  HAVING SUM(Marks) > 150;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display age groups having more than two students.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Age, COUNT(
+\f4\i ) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY Age\u8232  HAVING COUNT(
+\f2\i0 ) > 2;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 6
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display cities whose average marks are greater than 70.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City, AVG(Marks) AS Average_Marks\uc0\u8232  FROM students\u8232  GROUP BY City\u8232  HAVING AVG(Marks) > 70;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 7
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display departments whose highest marks are greater than 90.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, MAX(Marks) AS Highest_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department\u8232  HAVING MAX(Marks) > 90;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 8
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display departments whose lowest marks are less than 60.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, MIN(Marks) AS Lowest_Marks\uc0\u8232  FROM students\u8232  GROUP BY Department\u8232  HAVING MIN(Marks) < 60;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 9
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display cities whose total marks are greater than 100.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City, SUM(Marks) AS Total_Marks\uc0\u8232  FROM students\u8232  GROUP BY City\u8232  HAVING SUM(Marks) > 100;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 10
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display departments having exactly 2 students.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department, COUNT(
+\f4\i ) AS Total_Students\uc0\u8232  FROM students\u8232  GROUP BY Department\u8232  HAVING COUNT(
+\f2\i0 ) = 2;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs48 \cf2 \strokec2 ORDER BY Clause\'a0
+\f3 \cf0 \strokec3 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\fs32 \cf0 Question 1
+\f3\fs48 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by name.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Name;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by marks in descending order.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Marks DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by age.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Age;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by department.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by city.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY City;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 6
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by department and marks in descending order.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Department, Marks DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 7
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by age in descending order.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Age DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 8
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by city and name.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY City, Name;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 9
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by marks and age.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Marks DESC, Age ASC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 10
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all students ordered by department, city, and name.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT *\uc0\u8232  FROM students\u8232  ORDER BY Department, City, Name;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf2 \strokec2 WHERE + GROUP BY + HAVING + ORDER BY (Order of Execution)
+\f3\fs48 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs34\fsmilli17333 \cf0 SQL Execution Order
+\f3\fs28 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0
+\f2\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	1	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 FROM\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	2	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 WHERE\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	3	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 GROUP BY\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	4	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 HAVING\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	5	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 SELECT\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls1\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	6	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 ORDER BY\
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 1
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the average marks of each department considering only students older than 20 years. Show departments whose average marks are greater than 70 and sort the results by average marks in descending order.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department,\uc0\u8232  AVG(Marks) AS Average_Marks\u8232  FROM students\u8232  WHERE Age > 20\u8232  GROUP BY Department\u8232  HAVING AVG(Marks) > 70\u8232  ORDER BY Average_Marks DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the total number of students in each city considering only students whose marks are greater than 70. Show cities having more than one student and sort by total students.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City,\uc0\u8232  COUNT(
+\f4\i ) AS Total_Students\uc0\u8232  FROM students\u8232  WHERE Marks > 70\u8232  GROUP BY City\u8232  HAVING COUNT(
+\f2\i0 ) > 1\uc0\u8232  ORDER BY Total_Students DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the total marks of each department considering only students from Hyderabad and Pune. Show departments whose total marks are greater than 100 and order by total marks.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department,\uc0\u8232  SUM(Marks) AS Total_Marks\u8232  FROM students\u8232  WHERE City IN ('Hyderabad','Pune')\u8232  GROUP BY Department\u8232  HAVING SUM(Marks) > 100\u8232  ORDER BY Total_Marks DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the highest marks obtained in each city considering only students from the ECE department. Show cities whose highest marks are greater than 70 and order by highest marks.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT City,\uc0\u8232  MAX(Marks) AS Highest_Marks\u8232  FROM students\u8232  WHERE Department='ECE'\u8232  GROUP BY City\u8232  HAVING MAX(Marks) > 70\u8232  ORDER BY Highest_Marks DESC;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display the average age of students in each department considering only students whose city is not NULL. Show departments whose average age is greater than 20 and sort alphabetically.
+\f1\b0\fs24 \
+
+\f2\b\fs32 Query
+\f1\b0\fs24 \
+
+\f2\b\fs32 SELECT Department,\uc0\u8232  AVG(Age) AS Average_Age\u8232  FROM students\u8232  WHERE City IS NOT NULL\u8232  GROUP BY Department\u8232  HAVING AVG(Age) > 20\u8232  ORDER BY Department;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 Example
+\f1\b0\fs24 \cf0 \strokec3 \
+
+\f2\b\fs32 \cf2 \strokec2 ------------------
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 -- Create the Student table
+\f1\b0\fs24 \
+
+\f2\b\fs32 CREATE TABLE Student (
+\f1\b0\fs24 \
+
+\f2\b\fs32 	student_id INT AUTO_INCREMENT PRIMARY KEY,
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0\'a0\'a0\'a0first_name VARCHAR(50),
+\f1\b0\fs24 \
+
+\f2\b\fs32 	last_name VARCHAR(50),
+\f1\b0\fs24 \
+
+\f2\b\fs32 	email VARCHAR(100),
+\f1\b0\fs24 \
+
+\f2\b\fs32 	grade DECIMAL(5, 2),
+\f1\b0\fs24 \
+
+\f2\b\fs32 	enrollment_date DATE,
+\f1\b0\fs24 \
+
+\f2\b\fs32 	phone_number VARCHAR(15)
+\f1\b0\fs24 \
+
+\f2\b\fs32 );
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+
+\f2\b\fs32 -- Insert sample data
+\f1\b0\fs24 \
+
+\f2\b\fs32 INSERT INTO Student (first_name, last_name, email, grade, enrollment_date, phone_number) VALUES
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('John', 'Doe', 'john.doe@example.com', 88.50, '2024-01-10', '555-0101'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Jane', 'Smith', 'jane.smith@example.com', 92.00, '2024-01-15', '555-0102'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Emily', 'Johnson', 'emily.johnson@example.com', 78.00, '2024-02-01', NULL),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Michael', 'Williams', 'michael.williams@example.com', 85.00, '2024-01-20', '555-0103'),
+\f1\b0\fs24 \
+
+\f2\b\fs32 ('Anna', 'Brown', 'anna.brown@example.com', 95.00, '2024-02-05', '555-0104');
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 -- Perform WHERE clause operations
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 1. Basic Filtering by Grade
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student WHERE grade > 85;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 2. Filtering by Enrollment Date
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student WHERE enrollment_date >= '2024-01-15';
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 3. Filtering by Email Domain
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student WHERE email LIKE '%example.com';
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 4. Filtering by NULL Values in Phone Number
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student WHERE phone_number IS NULL;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 5. Filtering with Multiple Conditions
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student WHERE grade < 90 AND enrollment_date < '2024-02-01';
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 -- Perform GROUP BY operations
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 1. Group by Enrollment Date
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT enrollment_date, COUNT(*) AS student_count FROM Student GROUP BY enrollment_date;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 3. Group by Enrollment Month
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT MONTH(enrollment_date) AS month, COUNT(*) AS student_count FROM Student GROUP BY MONTH(enrollment_date);
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 4. Group by Grade and Enrollment Date
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT grade, enrollment_date, COUNT(*) AS student_count
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY grade, enrollment_date;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 5. Group by Email Domain
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT SUBSTRING_INDEX(email, '@', -1) AS email_domain, COUNT(*) AS student_count
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY email_domain;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 -- Perform HAVING operations
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 1. Filtering Groups with Student Count Greater Than 1
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT enrollment_date, COUNT(*) AS student_count
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY enrollment_date
+\f1\b0\fs24 \
+
+\f2\b\fs32 HAVING COUNT(*) > 1;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 2. Filtering by Average Grade
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT enrollment_date, AVG(grade) AS average_grade
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY enrollment_date
+\f1\b0\fs24 \
+
+\f2\b\fs32 HAVING AVG(grade) > 85;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 3. Filtering by Total Grade
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT enrollment_date, SUM(grade) AS total_grade
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY enrollment_date
+\f1\b0\fs24 \
+
+\f2\b\fs32 HAVING SUM(grade) > 400;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 -- Perform ORDER BY operations
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 1. Basic Sorting by Grade
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student ORDER BY grade;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 2. Descending Order by Grade
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student ORDER BY grade DESC;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 3. Sorting by Enrollment Date and Grade
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student ORDER BY enrollment_date, grade DESC;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 4. Sorting by Multiple Columns
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT * FROM Student ORDER BY
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf2 \strokec2 Order of execution
+\f1\b0\fs24 \cf0 \strokec3 \
+
+\f2\b\fs32 \cf2 \strokec2 \'95	Where-> group by-> having-> order by
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 \'a0
+\f1\b0\fs24 \
+
+\f2\b\fs32 -\cf5 \strokec5 - 4. Students with Grades Between 80 and 90, Grouped by Email Domain, Having More Than 1 Student per Domain, Ordered by Student Count
+\f1\b0\fs24 \cf0 \strokec3 \
+
+\f2\b\fs32 SELECT SUBSTRING_INDEX(email, '@', -1) AS email_domain, COUNT(*) AS student_count
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 WHERE grade BETWEEN 80 AND 90
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY email_domain
+\f1\b0\fs24 \
+
+\f2\b\fs32 HAVING COUNT(*) > 1
+\f1\b0\fs24 \
+
+\f2\b\fs32 ORDER BY student_count DESC;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 5. Students with Grades Above 85, Grouped by Grade, Having an Average Grade Above 85, Ordered by Grade in Ascending Order
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT grade, AVG(grade) AS average_grade, COUNT(*) AS student_count
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 WHERE grade > 85
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY grade
+\f1\b0\fs24 \
+
+\f2\b\fs32 HAVING AVG(grade) > 85
+\f1\b0\fs24 \
+
+\f2\b\fs32 ORDER BY grade ASC;
+\f1\b0\fs24 \
+
+\f2\b\fs32 \'a0
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf5 \strokec5 -- 7. Students with Enrollment Date in 2024, Grouped by Enrollment Date, Having an Average Grade Above 85, Ordered by Enrollment Date
+\f1\b0\fs24 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 SELECT enrollment_date, AVG(grade) AS average_grade
+\f1\b0\fs24 \
+
+\f2\b\fs32 FROM Student
+\f1\b0\fs24 \
+
+\f2\b\fs32 WHERE YEAR(enrollment_date) = 2024
+\f1\b0\fs24 \
+
+\f2\b\fs32 GROUP BY enrollment_date
+\f1\b0\fs24 \
+
+\f2\b\fs32 HAVING AVG(grade) > 85
+\f1\b0\fs24 \
+
+\f2\b\fs32 ORDER BY enrollment_date;
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs58\fsmilli29333 \cf2 \strokec2 Clauses Exercises
+\f3\fs48 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 CREATE TABLE: SALES
+\f3\fs36 \
+
+\f2\fs32 CREATE TABLE sales (
+\f3\fs36 \
+
+\f2\fs32 \'a0\'a0\'a0sale_id INT PRIMARY KEY,
+\f3\fs36 \
+
+\f2\fs32 \'a0\'a0\'a0product VARCHAR(50),
+\f3\fs36 \
+
+\f2\fs32 \'a0\'a0\'a0category VARCHAR(50),
+\f3\fs36 \
+
+\f2\fs32 \'a0\'a0\'a0units_sold INT,
+\f3\fs36 \
+
+\f2\fs32 \'a0\'a0\'a0unit_price INT,
+\f3\fs36 \
+
+\f2\fs32 \'a0\'a0\'a0region VARCHAR(50)
+\f3\fs36 \
+
+\f2\fs32 );
+\f3\fs36 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs24 \cf0 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 INSERT INTO sales (sale_id, product, category, units_sold, unit_price, region) VALUES
+\f3\fs36 \
+
+\f2\fs32 (1,\'a0 'Keyboard',\'a0 \'a0 'Electronics', 10, 1200,\'a0 'North'),
+\f3\fs36 \
+
+\f2\fs32 (2,\'a0 'Monitor', \'a0 \'a0 'Electronics', 5,\'a0 7000,\'a0 'South'),
+\f3\fs36 \
+
+\f2\fs32 (3,\'a0 'Chair', \'a0 \'a0 \'a0 'Furniture', \'a0 15, 2500,\'a0 'North'),
+\f3\fs36 \
+
+\f2\fs32 (4,\'a0 'Desk',\'a0 \'a0 \'a0 \'a0 'Furniture', \'a0 7,\'a0 4500,\'a0 'West'),
+\f3\fs36 \
+
+\f2\fs32 (5,\'a0 'Mouse', \'a0 \'a0 \'a0 'Electronics', 20, 800, \'a0 'East'),
+\f3\fs36 \
+
+\f2\fs32 (6,\'a0 'Sofa',\'a0 \'a0 \'a0 \'a0 'Furniture', \'a0 3,\'a0 15000, 'South'),
+\f3\fs36 \
+
+\f2\fs32 (7,\'a0 'Headphones',\'a0 'Electronics', 8,\'a0 1800,\'a0 'North'),
+\f3\fs36 \
+
+\f2\fs32 (8,\'a0 'Laptop',\'a0 \'a0 \'a0 'Electronics', 6,\'a0 55000, 'West'),
+\f3\fs36 \
+
+\f2\fs32 (9,\'a0 'Table', \'a0 \'a0 \'a0 'Furniture', \'a0 12, 6000,\'a0 'East'),
+\f3\fs36 \
+
+\f2\fs32 (10, 'Fan', \'a0 \'a0 \'a0 \'a0 'HomeAppliance', 18, 3000, 'South'),
+\f3\fs36 \
+
+\f2\fs32 (11, 'AC',\'a0 \'a0 \'a0 \'a0 \'a0 'HomeAppliance', 4, 35000, 'North'),
+\f3\fs36 \
+
+\f2\fs32 (12, 'Cupboard',\'a0 \'a0 'Furniture', \'a0 5, 12000, 'West'),
+\f3\fs36 \
+
+\f2\fs32 (13, 'Printer', \'a0 \'a0 'Electronics', 9, 9000,\'a0 'East'),
+\f3\fs36 \
+
+\f2\fs32 (14, 'Bed', \'a0 \'a0 \'a0 \'a0 'Furniture', \'a0 2, 25000, 'South'),
+\f3\fs36 \
+
+\f2\fs32 (15, 'Mobile',\'a0 \'a0 \'a0 'Electronics', 14, 20000, 'North');
+\f3\fs36 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs24 \cf0 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs61\fsmilli30667 \cf2 \strokec2 WHERE Clause\'a0
+\f3\fs48 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 Question 1
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all products that belong to the Electronics category.
+\f3\fs36 \
+
+\f2\fs32 Query
+\f3\fs36 \
+
+\f2\fs32 SELECT *\uc0\u8232  FROM sales\u8232  WHERE category = 'Electronics';
+\f3\fs36 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 \strokec3 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all products whose unit price is greater than 10000.
+\f3\fs36 \
+
+\f2\fs32 Query
+\f3\fs36 \
+
+\f2\fs32 SELECT *\uc0\u8232  FROM sales\u8232  WHERE unit_price > 10000;
+\f3\fs36 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 \strokec3 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all products sold in the North region.
+\f3\fs36 \
+
+\f2\fs32 Query
+\f3\fs36 \
+
+\f2\fs32 SELECT *\uc0\u8232  FROM sales\u8232  WHERE region = 'North';
+\f3\fs36 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 \strokec3 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all products where units sold are between 5 and 15.
+\f3\fs36 \
+
+\f2\fs32 Query
+\f3\fs36 \
+
+\f2\fs32 SELECT *\uc0\u8232  FROM sales\u8232  WHERE units_sold BETWEEN 5 AND 15;
+\f3\fs36 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 \strokec3 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Display all Furniture products whose unit price is greater than 5000.
+\f3\fs36 \
+
+\f2\fs32 Query
+\f3\fs36 \
+
+\f2\fs32 SELECT *\uc0\u8232  FROM sales\u8232  WHERE category = 'Furniture'\u8232  AND unit_price > 5000;
+\f3\fs36 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs48 \cf2 \strokec2 QUESTIONS ON GROUP BY + HAVING\'a0
+\f3\fs36 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 Question 1
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Total units sold per category where total units > 20
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category, SUM(units_sold) AS total_units\uc0\u8232  FROM sales\u8232  GROUP BY category\u8232  HAVING SUM(units_sold) > 20;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Category
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Total Units
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 72
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Furniture
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 44
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 HomeAppliance
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 22
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Total revenue per region where revenue > 50000
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  SUM(units_sold * unit_price) AS revenue\u8232  FROM sales\u8232  GROUP BY region\u8232  HAVING SUM(units_sold * unit_price) > 50000;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Revenue
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 363400
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 South
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 185000
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 West
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 435500
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 191000
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Count of products per category with more than 2 products
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  COUNT(product) AS product_count\u8232  FROM sales\u8232  GROUP BY category\u8232  HAVING COUNT(product) > 2;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Category
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Product Count
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 7
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Furniture
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 5
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Average unit price per category < 5000
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  AVG(unit_price) AS avg_price\u8232  FROM sales\u8232  GROUP BY category\u8232  HAVING AVG(unit_price) < 5000;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\f0\fs32 No rows found.
+\f1\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Regions with more than 1 Electronics product
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  COUNT(product) AS electronics_count\u8232  FROM sales\u8232  WHERE category='Electronics'\u8232  GROUP BY region\u8232  HAVING COUNT(product) > 1;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics Count
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 3
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 2
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs48 \cf2 \strokec2 QUESTIONS ON GROUPBY + ORDER BY
+\f3\fs36 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 Question 6
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Categories and total units sold, ordered descending
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  SUM(units_sold) AS total_units\u8232  FROM sales\u8232  GROUP BY category\u8232  ORDER BY total_units DESC;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Category
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Total Units
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 72
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Furniture
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 44
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 HomeAppliance
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 22
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 7
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Average unit price per region, ordered alphabetically
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  AVG(unit_price) AS avg_price\u8232  FROM sales\u8232  GROUP BY region\u8232  ORDER BY region ASC;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Average Price
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 5266.67
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 11700
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 South
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 15000
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 West
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 23833.33
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 8
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Total revenue per category, highest first
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  SUM(units_sold * unit_price) AS revenue\u8232  FROM sales\u8232  GROUP BY category\u8232  ORDER BY revenue DESC;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Category
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Revenue
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 771400
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Furniture
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 330000
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 HomeAppliance
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 194000
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 9
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Count of products in each region, descending
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  COUNT(product) AS product_count\u8232  FROM sales\u8232  GROUP BY region\u8232  ORDER BY product_count DESC;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Product Count
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 5
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 South
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 4
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 3
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 West
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 3
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 10
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Regions and total units sold, sorted by region
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  SUM(units_sold) AS total_units\u8232  FROM sales\u8232  GROUP BY region\u8232  ORDER BY region;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Total Units
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 41
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 50
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 South
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 30
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 West
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 18
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs48 \cf2 \strokec2 GROUP BY + HAVING + ORDER BY\'a0
+\f3\fs36 \cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\fs32 \cf0 Question 11
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Total revenue per region > 20000, order by revenue descending
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  SUM(units_sold * unit_price) AS revenue\u8232  FROM sales\u8232  GROUP BY region\u8232  HAVING SUM(units_sold * unit_price) > 20000\u8232  ORDER BY revenue DESC;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Revenue
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 West
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 435500
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 363400
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 191000
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 South
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 185000
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 12
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Total units sold per category > 10, order by category
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  SUM(units_sold) AS total_units\u8232  FROM sales\u8232  GROUP BY category\u8232  HAVING SUM(units_sold) > 10\u8232  ORDER BY category;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Category
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Total Units
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 72
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Furniture
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 44
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 HomeAppliance
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 22
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 13
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Count of products per region > 1, order alphabetically
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT region,\uc0\u8232  COUNT(product) AS product_count\u8232  FROM sales\u8232  GROUP BY region\u8232  HAVING COUNT(product) > 1\u8232  ORDER BY region;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Region
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Product Count
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 East
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 3
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 North
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 5
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 South
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 4
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5663\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 West
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 3
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 14
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Categories where avg price < 6000, order by avg price
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  AVG(unit_price) AS avg_price\u8232  FROM sales\u8232  GROUP BY category\u8232  HAVING AVG(unit_price) < 6000\u8232  ORDER BY avg_price;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\f0\fs32 No rows found.
+\f1\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs32 \cf0 Question 15
+\f3\fs36 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\b0\fs32 \cf0 Avg units sold per category > 5, order by average descending
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f2\b\fs32 \cf0 Query\uc0\u8232  
+\f0\b0 SELECT category,\uc0\u8232  AVG(units_sold) AS avg_units\u8232  FROM sales\u8232  GROUP BY category\u8232  HAVING AVG(units_sold) > 5\u8232  ORDER BY avg_units DESC;
+\f1\fs24 \
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 Answer
+\f1\fs24 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Category
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Average Units
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 HomeAppliance
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 11
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Electronics
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 10.29
+\f1\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth5683\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx4320
+\clvertalt \clshdrawnil \clwWidth5643\clftsWidth3 \clbrdrt\brdrs\brdrw10\brdrcf3 \clbrdrl\brdrs\brdrw10\brdrcf3 \clbrdrb\brdrs\brdrw10\brdrcf3 \clbrdrr\brdrs\brdrw10\brdrcf3 \clpadl133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 Furniture
+\f1\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\f0\fs32 \cf0 8.8
+\f1\fs24 \cell \lastrow\row
+\pard\pardeftab720\sa266\partightenfactor0
+
+\f0\fs32 \cf0 \'a0
+\f1\fs24 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f2\b\fs48 \cf2 \strokec2 Order of Execution\'a0
+\f3 \cf0 \strokec3 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs32 \cf0 Execution Order:
+\f1\b0\fs24 \
+
+\f2\b\fs32 WHERE \uc0\u8594  GROUP BY \u8594  HAVING \u8594  ORDER BY
+\f1\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 1
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 Display the total units sold for each region considering only 
+\f2\b Electronics
+\f0\b0  products. Show only regions where total units sold are greater than 
+\f2\b 15
+\f0\b0  and display the results in descending order.
+\f1\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Query
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 SELECT region,\uc0\u8232  SUM(units_sold) AS total_units\u8232  FROM sales\u8232  WHERE category = 'Electronics'\u8232  GROUP BY region\u8232  HAVING SUM(units_sold) > 15\u8232  ORDER BY total_units DESC;
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 2
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 Display the total revenue generated by each category considering only products whose 
+\f2\b unit price is greater than 2000
+\f0\b0 . Show only categories with revenue greater than 
+\f2\b 100000
+\f0\b0  and order by revenue in descending order.
+\f1\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Query
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 SELECT category,\uc0\u8232  SUM(units_sold * unit_price) AS revenue\u8232  FROM sales\u8232  WHERE unit_price > 2000\u8232  GROUP BY category\u8232  HAVING SUM(units_sold * unit_price) > 100000\u8232  ORDER BY revenue DESC;
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 3
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 Display the average unit price of each region considering only products where 
+\f2\b units sold are greater than or equal to 5
+\f0\b0 . Show only regions where the average price is greater than 
+\f2\b 5000
+\f0\b0  and order the results alphabetically.
+\f1\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Query
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 SELECT region,\uc0\u8232  AVG(unit_price) AS avg_price\u8232  FROM sales\u8232  WHERE units_sold >= 5\u8232  GROUP BY region\u8232  HAVING AVG(unit_price) > 5000\u8232  ORDER BY region;
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 4
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 Display the count of products in each category considering only products sold in the 
+\f2\b North
+\f0\b0  and 
+\f2\b South
+\f0\b0  regions. Show only categories having more than 
+\f2\b 2 products
+\f0\b0  and sort the count in descending order.
+\f1\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Query
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 SELECT category,\uc0\u8232  COUNT(
+\f5\i ) AS product_count\uc0\u8232  FROM sales\u8232  WHERE region IN ('North','South')\u8232  GROUP BY category\u8232  HAVING COUNT(
+\f0\i0 ) > 2\uc0\u8232  ORDER BY product_count DESC;
+\f1\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec3 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f2\b\fs45\fsmilli22667 \cf0 Question 5
+\f3\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b0\fs32 \cf0 Display the total revenue generated in each region considering only products whose 
+\f2\b unit price is less than 10000
+\f0\b0 . Show only regions having revenue greater than 
+\f2\b 50000
+\f0\b0  and display the results in descending order of revenue.
+\f1\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 Query
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 SELECT region,\uc0\u8232  SUM(units_sold * unit_price) AS revenue\u8232  FROM sales\u8232  WHERE unit_price < 10000\u8232  GROUP BY region\u8232  HAVING SUM(units_sold * unit_price) > 50000\u8232  ORDER BY revenue DESC;
+\f1\fs24 \
+
+\f0\fs32 These questions are ideal for teaching the SQL execution order:
+\f1\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b\fs32 \cf0 WHERE \uc0\u8594  GROUP BY \u8594  HAVING \u8594  ORDER BY
+\f1\b0\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs32 \cf0 They clearly demonstrate:
+\f1\fs24 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls2\ilvl0
+\f2\b\fs32 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 WHERE
+\f0\b0  filters rows before grouping.\
+\ls2\ilvl0
+\f2\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 GROUP BY
+\f0\b0  creates groups.\
+\ls2\ilvl0
+\f2\b \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 HAVING
+\f0\b0  filters the groups.\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls2\ilvl0
+\f2\b \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec3 ORDER BY
+\f0\b0  sorts the final result.\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs24 \cf0 \
+}

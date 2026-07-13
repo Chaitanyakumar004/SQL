@@ -1,0 +1,987 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 TimesNewRomanPS-BoldMT;\f1\froman\fcharset0 Times-Bold;\f2\froman\fcharset0 TimesNewRomanPSMT;
+\f3\froman\fcharset0 Times-Roman;\f4\fnil\fcharset0 AppleColorEmoji;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red255\green255\blue11;\red109\green109\blue109;
+}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;\cssrgb\c100000\c100000\c0;\cssrgb\c50196\c50196\c50196;
+}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat0\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid401\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid5}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Constraints in MySQL
+\f1\fs48 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 What are Constraints?
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 Constraints
+\f2\b0  are rules applied to table columns in MySQL to ensure that only 
+\f0\b valid and accurate data
+\f2\b0  is stored in the database.
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 In simple words:
+\f3\fs24 \
+\pard\pardeftab720\li800\fi-800\ri800\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Constraints = Rules that control the data entered into a table.
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Why do we use Constraints?
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\b0\fs29\fsmilli14667 \cf0 Constraints are used to:
+\f3\fs24 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0
+\f2\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \'a0Maintain data integrity\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \'a0Prevent invalid data entry\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \'a0Avoid duplicate records\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \'a0Ensure relationships between tables\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls1\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \'a0Make the database reliable and consistent\
+\pard\pardeftab720\sa320\partightenfactor0
+\cf0 \cb3 integrity constraints:-
+\f3\fs24 \cb1 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \'95	1) NOT NULL
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'95	2) UNIQUE
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'95	3) PRIMARY KEY
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 .\'a0 \'a0 \'a0 \'a0 4) composite key
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'95	5) FOREIGN KEY or REFERENCECIAL INTEGRITY
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'95	6)CHECK
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0\'a0\'a0\'a0\'a0\'a0\'a0\'a07) default constraint
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 not null:\cb1  cannot allowed null values
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 use mydb;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table student1
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(3)not null,
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(10), marks int(3));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into student1 values (101,"arun",50);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 select*from student1;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into student1 values (null,"kiran",70); \'a0 -- error
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 unique:-\cb1  not allowed duplicate values
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 Column level constraints
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 use hr;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table student1
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(3)unique,
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(10),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0marks int(3));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0\'a0insert into student1 values(101,"arun",50);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0\'a0\'a0\'a0insert into student1 values(101,"kiran",60);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0\'a0\'a0\'a0insert into student1 values(null,"malli",70);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0\'a0\'a0\'a0insert into student1 values(null,"mouni",80);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\li480\fi-480\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 --table level constraints
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 use malli;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table student1
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(3),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(10),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0marks int(3)
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 unique(sno));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 primarykey:\cb1  combination of unique +null
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 use malli;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table student1
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(3) primary key,\'a0 -- not null union	
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(10),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0marks int(3));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0insert into student1 values(101,"arun",50); -- valid
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0insert into student1 values(101,"ramesh",60); -- invalid
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0insert into student1 values(null,"suresh",60); -- invalid
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 composite key:\cb1  we can create a primary key in a combination of 2 columns called a composite key.
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 Composite keys can be applied only at table level.
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 use malli;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table student1
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(3) ,
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 Class int(3),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(10),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0marks int(3),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 primary key(sno,class));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 foreign key:-
+\f3\fs24 \cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 a foreign key is a key\'a0 used to link two tables together.
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 A foreign key is a field(or collection of fields) in one table that refers to the primary key in another table.
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 The table containing the foreign key is called the child table. And the table containing the candidate key is called the referenced or parent table
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 //parent table
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 use mydb;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table school(
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sno int(3),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(15),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 marks int(3),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 primary key(sno));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into school values(101,"arun",90);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into school values(102,"kiran",70);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into school values(103,"amit",80);
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 select* from school;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 //child table
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table library
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(3), foreign key(sno) references school (sno),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 book_name varchar(10));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into library values(102,"java");
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 select*from library;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into library values(108,"c");\'a0 -- not allowed
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into library values(null,".net");
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 check constraint:-
+\f3\fs24 \cb1 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 use sys;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 create table student
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (sno int(5),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 sname varchar(15),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 marks int(5) check(marks between 50 and 100));
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into student values(101,"amith",60); -- valid
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into student values(101,"amith",45); -- invalid
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 select*from student;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into student values(101,"amith",105); -- invalid
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 \'a0
+\f3\fs24 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 \cb3 default constraint:-
+\f3\fs24 \cb1 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 create table order
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 (id int(5),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 ordernumber int(5),
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 orderdate datetime default now());
+\f3\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f2\fs29\fsmilli14667 \cf0 select now();
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into orders values(101,1342375,"2023-02-10 01:21:31");
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 select*from orders;
+\f3\fs24 \
+
+\f2\fs29\fsmilli14667 insert into orders (id,ordernumber) values (102, 4244667);
+\f3\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 What are Referential Actions?
+\f1\fs48 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Referential actions define what happens to child table data when the parent table data is updated or deleted.
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 They are used with FOREIGN KEY constraints.
+\f3\b0\fs24 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 1. ON DELETE CASCADE
+\f1\fs48 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Concept
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 When a parent row is deleted, all matching child rows are automatically deleted.
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f4\fs29\fsmilli14667 \cf0 \uc0\u55357 \u56615 
+\f0\b  What it does
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Keeps data consistent by removing dependent records automatically.
+\f3\b0\fs24 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0Example
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 -- Parent Table
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 CREATE TABLE Departments (
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0dept_id INT PRIMARY KEY,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0dept_name VARCHAR(50)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 );
+\f3\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 -- Child Table
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 CREATE TABLE Employees (
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0emp_id INT PRIMARY KEY,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0name VARCHAR(100),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0dept_id INT,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0FOREIGN KEY (dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0REFERENCES Departments(dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0ON DELETE CASCADE
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 );
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Insert Records
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 INSERT INTO Departments VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (1, 'IT'),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (2, 'HR');
+\f3\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 INSERT INTO Employees VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (101, 'Rahul', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (102, 'Sneha', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (103, 'Amit', 2);
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Operation
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 DELETE FROM Departments WHERE dept_id = 1;
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Result
+\f1\fs28 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls2\ilvl0
+\f0\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Dept 1 deleted\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls2\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Employees with dept_id = 1 also deleted automatically
+\f2\b0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f3\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f4\fs29\fsmilli14667 \cf0 \uc0\u55357 \u56633 
+\f0\b  2. ON UPDATE CASCADE
+\f1\fs48 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Concept
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 When a parent key is updated, all matching child foreign keys are updated automatically.
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0What it does
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Maintains consistency when primary key changes.
+\f3\b0\fs24 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0Example
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 CREATE TABLE Employees (
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0emp_id INT PRIMARY KEY,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0name VARCHAR(100),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0dept_id INT,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0FOREIGN KEY (dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0REFERENCES Departments(dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0ON UPDATE CASCADE
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 );
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Insert Records
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 INSERT INTO Departments VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (1, 'IT'),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (2, 'HR');
+\f3\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 INSERT INTO Employees VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (101, 'Rahul', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (102, 'Sneha', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (103, 'Amit', 2);
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Operation
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 UPDATE Departments SET dept_id = 10 WHERE dept_id = 1;
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Result
+\f1\fs28 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls3\ilvl0
+\f0\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 dept_id changed from 1 \uc0\u8594  10\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls3\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Employees dept_id also updated automatically to 10
+\f2\b0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f3\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a03. ON DELETE SET NULL
+\f1\fs48 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Concept
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 When a parent row is deleted, the child foreign key becomes NULL.
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0What it does
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Keeps the child record but removes the relationship.
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0Column must allow NULL
+\f3\b0\fs24 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0Example
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 CREATE TABLE Employees (
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0emp_id INT PRIMARY KEY,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0name VARCHAR(100),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0dept_id INT NULL,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0FOREIGN KEY (dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0REFERENCES Departments(dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0ON DELETE SET NULL
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 );
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Insert Records
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 INSERT INTO Departments VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (1, 'IT'),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (2, 'HR');
+\f3\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 INSERT INTO Employees VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (101, 'Rahul', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (102, 'Sneha', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (103, 'Amit', 2);
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Operation
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 DELETE FROM Departments WHERE dept_id = 1;
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Result
+\f1\fs28 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls4\ilvl0
+\f0\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Dept 1 deleted\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls4\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Employees remain, but dept_id becomes NULL
+\f2\b0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f3\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f4\fs29\fsmilli14667 \cf0 \uc0\u55357 \u56633 
+\f0\b  4. ON UPDATE SET NULL
+\f1\fs48 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Concept
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 When a parent key is updated, the child foreign key becomes NULL.
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0What it does
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 \'a0Breaks relationships instead of updating value.
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0Column must allow NULL
+\f3\b0\fs24 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0Example
+\f1\fs36 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 CREATE TABLE Employees (
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0emp_id INT PRIMARY KEY,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0name VARCHAR(100),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0dept_id INT NULL,
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0FOREIGN KEY (dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0REFERENCES Departments(dept_id)
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 \'a0\'a0\'a0ON UPDATE SET NULL
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 );
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f4\fs29\fsmilli14667 \cf0 \uc0\u55357 \u56637 
+\f0\b  Insert Records
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 INSERT INTO Departments VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (1, 'IT'),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (2, 'HR');
+\f3\b0\fs24 \
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 INSERT INTO Employees VALUES
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (101, 'Rahul', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (102, 'Sneha', 1),
+\f3\b0\fs24 \
+
+\f0\b\fs29\fsmilli14667 (103, 'Amit', 2);
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f4\fs29\fsmilli14667 \cf0 \uc0\u55357 \u56637 
+\f0\b  Operation
+\f1\fs28 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 UPDATE Departments SET dept_id = 10 WHERE dept_id = 1;
+\f3\b0\fs24 \
+\pard\pardeftab720\sa106\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0  Result
+\f1\fs28 \
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls5\ilvl0
+\f0\fs29\fsmilli14667 \cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Parent updated\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa320\partightenfactor0
+\ls5\ilvl0\cf0 \kerning1\expnd0\expndtw0 \outl0\strokewidth0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 Child dept_id becomes NULL (not 10)
+\f2\b0 \
+\pard\pardeftab720\sa320\partightenfactor0
+
+\f3\fs24 \cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf4 \strokec4 \
+\pard\pardeftab720\sa240\partightenfactor0
+\cf0 \strokec2 \
+\pard\pardeftab720\sa160\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 \'a0Final Summary
+\f1\fs48 \
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth3254\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2880
+\clvertalt \clshdrawnil \clwWidth5843\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx5760
+\clvertalt \clshdrawnil \clwWidth5784\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\sa320\qc\partightenfactor0
+
+\f0\fs29\fsmilli14667 \cf0 Action
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 When Parent Changes
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Child Table Result
+\f3\b0\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth3254\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2880
+\clvertalt \clshdrawnil \clwWidth5843\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx5760
+\clvertalt \clshdrawnil \clwWidth5784\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 ON DELETE CASCADE
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Delete parent
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Child rows deleted
+\f3\b0\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth3254\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2880
+\clvertalt \clshdrawnil \clwWidth5843\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx5760
+\clvertalt \clshdrawnil \clwWidth5784\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 ON UPDATE CASCADE
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Update parent
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Child updated
+\f3\b0\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth3254\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2880
+\clvertalt \clshdrawnil \clwWidth5843\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx5760
+\clvertalt \clshdrawnil \clwWidth5784\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 ON DELETE SET NULL
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Delete parent
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Child set to NULL
+\f3\b0\fs24 \cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt \clshdrawnil \clwWidth3254\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx2880
+\clvertalt \clshdrawnil \clwWidth5843\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx5760
+\clvertalt \clshdrawnil \clwWidth5784\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt133 \clpadl133 \clpadb133 \clpadr133 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 ON UPDATE SET NULL
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Update parent
+\f3\b0\fs24 \cell 
+\pard\intbl\itap1\pardeftab720\sa320\partightenfactor0
+
+\f0\b\fs29\fsmilli14667 \cf0 Child set to NULL
+\f3\b0\fs24 \cell \lastrow\row
+\pard\pardeftab720\partightenfactor0
+\cf0 \
+\
+}
